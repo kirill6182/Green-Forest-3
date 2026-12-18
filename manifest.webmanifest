@@ -1,0 +1,19 @@
+{
+  "name": "Зелёный дневник — подсчёт калорий",
+  "short_name": "Дневник",
+  "description": "Дневник питания, воды и веса",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3e9",
+  "theme_color": "#edf3e9",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
